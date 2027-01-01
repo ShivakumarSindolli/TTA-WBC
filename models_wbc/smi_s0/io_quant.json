@@ -1,0 +1,38 @@
+{
+ "inputs": [
+  {
+   "name": "Input_2_out_0",
+   "dtype": "u8",
+   "shape": [
+    1,
+    128,
+    128,
+    3
+   ],
+   "scale": 0.007843138,
+   "zero_point": 128
+  }
+ ],
+ "outputs": [
+  {
+   "name": "Quantize_253_out_0",
+   "dtype": "i8",
+   "shape": [
+    1,
+    5
+   ],
+   "scale": 0.082155608,
+   "zero_point": -47
+  },
+  {
+   "name": "Quantize_250_out_0",
+   "dtype": "i8",
+   "shape": [
+    1,
+    1280
+   ],
+   "scale": 0.022515113,
+   "zero_point": -128
+  }
+ ]
+}

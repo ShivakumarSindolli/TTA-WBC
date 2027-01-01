@@ -1,0 +1,34 @@
+{
+ "ckpt": "runs_dg/strong_mix_inorm_s0/best.pt",
+ "epoch": 6,
+ "id_val_macro_f1": 0.9669990182174708,
+ "dg": {
+  "aug": "geom,strong",
+  "mixstyle": 0.5,
+  "inorm": true,
+  "crop": 1.0,
+  "scale_lo": 0.8,
+  "inorm_mu": [
+   179.9796437072754,
+   137.74480975341797,
+   150.2734840698242
+  ],
+  "inorm_sd": [
+   40.91225685213055,
+   48.00062305775159,
+   24.40070496317769
+  ]
+ },
+ "size": 128,
+ "classes": [
+  "neutrophil",
+  "lymphocyte",
+  "monocyte",
+  "eosinophil",
+  "basophil"
+ ],
+ "outputs": [
+  "logits",
+  "feature"
+ ]
+}

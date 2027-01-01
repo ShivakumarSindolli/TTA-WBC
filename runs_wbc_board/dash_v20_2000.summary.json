@@ -1,0 +1,52 @@
+{
+ "cells": 2000,
+ "missing_lines": 0,
+ "usb_vs_board_src_mismatch": 0,
+ "usb_vs_board_max_prob_diff": 9.998357531843319e-07,
+ "rerun_not_identical": 0,
+ "src": {
+  "acc": 0.772,
+  "macro_f1": 0.6726100493164252
+ },
+ "tta8+lame": {
+  "acc": 0.804,
+  "macro_f1": 0.692837737429252
+ },
+ "agree_with_benchmark": {
+  "src": 0.9945,
+  "tta8+lame": 0.9925
+ },
+ "agree_counts": {
+  "src": [
+   1989,
+   2000
+  ],
+  "tta8+lame": [
+   1985,
+   2000
+  ]
+ },
+ "npu1_ms_median": 11.938,
+ "npu8_ms_median": 87.581,
+ "rerun_ms_median": 10.808,
+ "board_ms_median": 148.486,
+ "host_roundtrip_ms_median": 228.894461499749,
+ "minutes": 8.448989570140839,
+ "firmware": "fw_dash v20",
+ "args": {
+  "desc": "serial:/dev/ttyACM1:921600",
+  "log_tty": "/dev/ttyACM0",
+  "model_dir": "models_wbc/smi_s0",
+  "data_root": "wbc_data_demo",
+  "split": "val",
+  "n": 2000,
+  "seed": 0,
+  "out": "runs_wbc_board/dash_v20_2000.jsonl",
+  "compare": [
+   "src=runs_wbc_board/usb_src_2000.jsonl",
+   "tta8+lame=runs_wbc_board/usb_tta8lame_2000.jsonl"
+  ],
+  "max_usb_mismatch": 0,
+  "allow_not_fresh": false
+ }
+}

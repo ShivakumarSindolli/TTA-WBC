@@ -1,0 +1,102 @@
+[
+ {
+  "method": "src",
+  "file": "runs_wbc_board/usb_src_2000.jsonl",
+  "cells": 2000,
+  "acc": 0.7705,
+  "macro_f1": 0.6709149584340388,
+  "calls": 1.0,
+  "net_ms": 11.835983840942383,
+  "cell_ms": 55.63793800001804,
+  "confusion": [
+   [
+    559,
+    45,
+    27,
+    4,
+    8
+   ],
+   [
+    0,
+    260,
+    0,
+    0,
+    0
+   ],
+   [
+    1,
+    45,
+    186,
+    0,
+    45
+   ],
+   [
+    89,
+    9,
+    1,
+    504,
+    6
+   ],
+   [
+    0,
+    87,
+    91,
+    1,
+    32
+   ]
+  ],
+  "agree_emulated": 0.979,
+  "emulated_macro_f1": 0.6791605850529411,
+  "emulated_file": "runs_wbc_board/emu_src_2000.jsonl"
+ },
+ {
+  "method": "tta8+lame",
+  "file": "runs_wbc_board/usb_tta8lame_2000.jsonl",
+  "cells": 2000,
+  "acc": 0.803,
+  "macro_f1": 0.6878862519941872,
+  "calls": 8.0,
+  "net_ms": 94.59915474843979,
+  "cell_ms": 432.70760650000284,
+  "confusion": [
+   [
+    564,
+    44,
+    21,
+    9,
+    5
+   ],
+   [
+    0,
+    260,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    42,
+    202,
+    0,
+    33
+   ],
+   [
+    43,
+    7,
+    0,
+    556,
+    3
+   ],
+   [
+    0,
+    80,
+    107,
+    0,
+    24
+   ]
+  ],
+  "agree_emulated": 0.983,
+  "emulated_macro_f1": 0.6954174305908165,
+  "emulated_file": "runs_wbc_board/emu_tta8lame_2000.jsonl"
+ }
+]
